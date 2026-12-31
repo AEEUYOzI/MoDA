@@ -110,3 +110,4 @@ Each frame is classified separately, and the class with the most votes wins. Tie
 * MoDA_weights: https://drive.google.com/file/d/1QjrATlKaIKd2fqOrxN9ng6nUP2FNicID/view?usp=drive_link
 * MoDA_init: https://drive.google.com/file/d/1gEUpEqMZdWTe4ateIeR3KQXoMLqGliHV/view?usp=drive_link
 * MoDA_figure_assets: https://drive.google.com/file/d/1fvwxa7yMDP3LcBrAySdM0rdo1LJ5tLRJ/view?usp=drive_link
+* MAD_dataset: https://drive.google.com/drive/folders/1b8eD_n6-Kw1oAa-nj8-An8yeoiF9Ocy2?usp=drive_link
